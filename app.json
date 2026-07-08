@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "القرآن الكريم - بصوت المنشاوي",
+    "slug": "quran-offline-minshawi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B3D2E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.quranminshawi",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio"]
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.quranminshawi",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B3D2E"
+      },
+      "permissions": ["INTERNET", "WAKE_LOCK", "FOREGROUND_SERVICE"]
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
